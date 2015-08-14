@@ -1,0 +1,1 @@
+The site basically use CakePhP Framework. Its a simple MVC based framework for php developing. Controllers are mapped along with views to access the model aligned with database models. 
